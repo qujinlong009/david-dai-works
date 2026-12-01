@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大卫·戴的作品汇总 · 礼貌体验</title>
+<style>
+  :root{
+    --bg:#050608;
+    --card:rgba(255,255,255,.045);
+    --line:rgba(212,175,55,.28);
+    --gold:#e5c476;
+    --gold-soft:#bfa06a;
+    --text:#eae6dd;
+    --muted:#9d9689;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    min-height:100vh;
+    background:
+      radial-gradient(1100px 620px at 22% -8%, rgba(229,196,118,.14), transparent 62%),
+      radial-gradient(900px 520px at 82% 6%, rgba(90,130,190,.12), transparent 60%),
+      var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;
+    line-height:1.7;
+    padding:56px 20px 72px;
+  }
+  .wrap{max-width:880px;margin:0 auto}
+  .eyebrow{
+    letter-spacing:.42em;font-size:12px;color:var(--gold-soft);
+    text-transform:uppercase;margin-bottom:18px;
+  }
+  h1{
+    font-size:clamp(28px,5vw,44px);font-weight:600;letter-spacing:.06em;
+    background:linear-gradient(180deg,#fff6dd,#e5c476 65%,#a98c4d);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .lead{margin-top:14px;color:var(--muted);font-size:15px;max-width:640px}
+  .grid{display:grid;gap:18px;margin-top:40px}
+  .card{
+    position:relative;display:block;text-decoration:none;color:inherit;
+    border:1px solid var(--line);border-radius:18px;
+    background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.018));
+    padding:24px 26px 22px;
+    transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease;
+    overflow:hidden;
+  }
+  .card::after{
+    content:"";position:absolute;inset:0;border-radius:inherit;
+    background:radial-gradient(520px 220px at 15% 0%,rgba(229,196,118,.16),transparent 70%);
+    opacity:0;transition:opacity .3s ease;pointer-events:none;
+  }
+  .card:hover{transform:translateY(-4px);border-color:rgba(229,196,118,.55);box-shadow:0 18px 46px rgba(0,0,0,.55)}
+  .card:hover::after{opacity:1}
+  .card-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .no{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:var(--gold-soft);letter-spacing:.16em}
+  h2{font-size:20px;font-weight:600;margin-top:6px;letter-spacing:.02em}
+  .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+  .tag{font-size:12px;color:var(--gold-soft);border:1px solid rgba(229,196,118,.24);border-radius:999px;padding:3px 11px}
+  .desc{margin-top:14px;color:var(--muted);font-size:14px}
+  .url{
+    margin-top:16px;display:flex;align-items:center;gap:10px;
+    font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;color:var(--gold);
+    word-break:break-all;
+  }
+  .url span.arrow{margin-left:auto;color:var(--muted);transition:transform .3s ease}
+  .card:hover .url span.arrow{transform:translateX(4px);color:var(--gold)}
+  .note{
+    margin-top:40px;padding:22px 24px;border:1px dashed rgba(229,196,118,.24);
+    border-radius:16px;background:rgba(255,255,255,.02);
+  }
+  .note h3{font-size:14px;color:var(--gold-soft);letter-spacing:.1em;margin-bottom:10px;font-weight:600}
+  .note p{color:var(--muted);font-size:14px}
+  footer{margin-top:56px;color:#5f5b53;font-size:12px;letter-spacing:.08em;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Works Collection</div>
+  <h1>大卫·戴的作品汇总</h1>
+  <p class="lead">手势交互的圣诞树、生日蛋糕等 AI 小玩法，复制链接到浏览器打开即可体验。礼貌体验，友好交流。</p>
+
+  <div class="grid">
+    <a class="card" href="https://christmas-birthday-wonderland.pages.dev/" target="_blank" rel="noopener">
+      <div class="card-head">
+        <div>
+          <div class="no">01</div>
+          <h2>手势交互圣诞树 + 生日蛋糕</h2>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">手势识别</span><span class="tag">圣诞树</span><span class="tag">生日蛋糕</span>
+      </div>
+      <p class="desc">镜头手势控制的粒子圣诞树场景，附带生日蛋糕彩蛋，开摄像头即可隔空操作。</p>
+      <div class="url">christmas-birthday-wonderland.pages.dev <span class="arrow">→</span></div>
+    </a>
+
+    <a class="card" href="https://aurora-noel.pages.dev/" target="_blank" rel="noopener">
+      <div class="card-head">
+        <div>
+          <div class="no">02</div>
+          <h2>极光圣诞夜 · Aurora Noel</h2>
+        </div>
+      </div>
+      <div class="tags">
+        <span class="tag">圣诞树</span><span class="tag">粒子特效</span><span class="tag">节日氛围</span>
+      </div>
+      <p class="desc">以极光为背景的圣诞树光效场景，适合大屏、投屏和随手截图做壁纸。</p>
+      <div class="url">aurora-noel.pages.dev <span class="arrow">→</span></div>
+    </a>
+  </div>
+
+  <div class="note">
+    <h3>关于</h3>
+    <p>AI 提示词整理在群文件里了，可自取；主包公益分享，会一直更新好玩、炫酷、实用的内容。拿到提示词后可以自己复刻一版，大家在群里友好交流就好。</p>
+  </div>
+
+  <footer>© 大卫·戴 · 作品汇总（内容整理自原文档）</footer>
+</div>
+</body>
+</html>
